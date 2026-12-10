@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{Z Rho}} | Data Analytics & BI Portfolio</title>
+  <link rel="stylesheet" href="s.css" />
+</head>
+<body>
+
+  <!-- Sticky Top Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="monogram" aria-label="Home">{{INITIALS}}</a>
+
+      <nav id="menu" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.pdf" target="_blank" class="btn-resume">Resume PDF</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero / Introduction -->
+    <section id="about" class="hero">
+      <p class="eyebrow">Data Analytics • Business Intelligence • Python</p>
+      <h1>Hi, I'm {{Z Rho}}.</h1>
+      <p class="lead">
+        I'm a final-year BCA student specializing in Data Science and Analytics. I enjoy taking messy, unstructured datasets and turning them into clean Python pipelines, clear Power BI dashboards, and practical AI tools that help people make faster decisions.
+      </p>
+      <div class="hero-links">
+        <a href="#projects" class="btn-primary">Explore Projects</a>
+        <a href="resume.pdf" target="_blank" class="btn-secondary">Download Resume (PDF)</a>
+        <a href="https://github.com/nix-priyanshu" target="_blank" class="text-link">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/nix-priyanshu/" target="_blank" class="text-link">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- Education & Training (Dedicated Section like Cheryl's) -->
+    <section id="education" class="section">
+      <h2>Education & Training</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <span class="badge">2023 – 2026</span>
+          </div>
+          <p class="subtitle">GGSIPU-IITM</p>
+          <ul>
+            <li>Specialization in Data Science, Analytics & Software Engineering</li>
+            <li><strong>Relevant Coursework:</strong> Database Management Systems (SQL), Data Structures & Algorithms, Python Programming, Probability & Statistics, Machine Learning Fundamentals</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Summer Industrial Training</h3>
+            <span class="badge">Summer 2025</span>
+          </div>
+          <p class="subtitle">GRAStech — Generative & Agentic AI Architectures</p>
+          <ul>
+            <li>Built retrieval-augmented generation (RAG) workflows using LangChain, LangGraph, and FAISS</li>
+            <li>Integrated structured data querying with conversational interfaces using Python and FastAPI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <p class="section-intro">End-to-end analytics and AI projects built from raw datasets.</p>
+
+      <div class="grid-2">
+        <!-- Project 1 -->
+        <article class="card project-card">
+          <div class="project-preview">
+            <!-- Replace with: <img src="assets/rfm-dashboard.png" alt="Customer RFM Power BI Dashboard"> -->
+            <span>Add Screenshot: Power BI RFM Dashboard</span>
+          </div>
+          <p class="tag">E-Commerce Analytics • BI</p>
+          <h3>Customer RFM Segmentation Engine</h3>
+          <p>
+            Cleaned raw transaction logs in Python to calculate Recency, Frequency, and Monetary scores, clustered buyers with K-Means into distinct segments, and built an interactive Power BI dashboard for retention tracking.
+          </p>
+          <div class="tech-list">
+            <span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>Power BI</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/nix-priyanshu" target="_blank">Source Code (GitHub) ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card">
+          <div class="project-preview">
+            <!-- Replace with: <img src="assets/predictive-assistant.png" alt="Predictive AI Assistant UI"> -->
+            <span>Add Screenshot: LangGraph Chat Interface</span>
+          </div>
+          <p class="tag">Machine Learning • Agentic AI</p>
+          <h3>Predictive AI Business Assistant</h3>
+          <p>
+            Combined Scikit-Learn churn and sales forecasting models with a stateful LangGraph agent so non-technical users can ask questions about live model predictions in plain English.
+          </p>
+          <div class="tech-list">
+            <span>Python</span><span>Scikit-Learn</span><span>LangGraph</span><span>Gemini API</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/nix-priyanshu" target="_blank">Source Code (GitHub) ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card">
+          <div class="project-preview">
+            <!-- Replace with: <img src="assets/cyberguardian.png" alt="CyberGuardian Streamlit App"> -->
+            <span>Add Screenshot: Streamlit Audit Report</span>
+          </div>
+          <p class="tag">RAG • Automation</p>
+          <h3>CyberGuardian Connect</h3>
+          <p>
+            Built a log-analysis workflow that retrieves remediation playbooks using FAISS vector search, includes a human-in-the-loop review step, and exports structured PDF audit summaries.
+          </p>
+          <div class="tech-list">
+            <span>Python</span><span>FAISS</span><span>FastAPI</span><span>Streamlit</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/nix-priyanshu" target="_blank">Source Code (GitHub) ↗</a>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="card project-card">
+          <div class="project-preview">
+            <!-- Replace with: <img src="assets/portfolio-preview.png" alt="Personal Portfolio"> -->
+            <span>Personal Web Engineering</span>
+          </div>
+          <p class="tag">Frontend • UI</p>
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            Designed and coded a lightweight, responsive portfolio using semantic HTML, CSS Grid, and vanilla JavaScript with dark/light theme persistence and zero external frameworks.
+          </p>
+          <div class="tech-list">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com/nix-priyanshu" target="_blank">Source Code (GitHub) ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Data & Analytics</h3>
+          <p>Python, Pandas, NumPy, SQL, Excel, ETL Pipelines, Data Cleaning</p>
+        </div>
+        <div class="card">
+          <h3>BI & Visualization</h3>
+          <p>Power BI Desktop, Tableau Desktop, KPI Modeling, Interactive Dashboards</p>
+        </div>
+        <div class="card">
+          <h3>ML, AI & Deployment</h3>
+          <p>Scikit-Learn, NLP, LangChain, LangGraph, FAISS, FastAPI, Streamlit, Git</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Get in Touch</h2>
+      <div class="card contact-box">
+        <p>
+          I'm currently open to data analytics internships, junior BI roles, and freelance dashboard or data-cleaning projects. Feel free to reach out!
+        </p>
+        <div class="contact-links">
+          <a href="mailto:zrho.one10@gmail.com" class="btn-primary">{{EMAIL}}</a>
+          <a href="https://github.com/nix-priyanshu" target="_blank" class="btn-secondary">GitHub</a>
+          <a href="https://www.linkedin.com/in/nix-priyanshu/" target="_blank" class="btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 {{PEN_NAME}} • Built with semantic HTML, CSS, and vanilla JavaScript.</p>
+    <a href="#" class="back-to-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
